@@ -30,7 +30,7 @@ fun NotesScreen(
     //a  callback that recives a string
 
    onSavedNotes:(String)-> Unit
-
+//efefte
 
 
 
